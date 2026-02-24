@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[75833,["./_next/static/chunks/a5ace4d8302a5d17.js"],"default"]
+3:I[62699,["./_next/static/chunks/d34a55aa7cb7b83e.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"TOM3tM5wvE__XaRK5B-H8","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen","children":[["$","$L2",null,{}],["$","section",null,{"className":"h-screen bg-[#121212] flex items-center justify-center px-4","children":["$","div",null,{"className":"max-w-4xl text-center","children":[["$","h2",null,{"className":"text-4xl md:text-6xl font-bold text-white mb-6","children":"Scroll Beyond"}],["$","p",null,{"className":"text-xl text-gray-400","children":"The animation above demonstrates smooth scroll-driven interactions using GSAP ScrollTrigger."}]]}]}]]}],[["$","script","script-0",{"src":"./_next/static/chunks/a5ace4d8302a5d17.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
