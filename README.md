@@ -1,36 +1,93 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Scroll-Driven Hero Section Animation
+
+A smooth scroll-driven hero section animation built with Next.js, React, GSAP, and Tailwind CSS.
+
+## Features
+
+- **Scroll-Based Animation**: Car moves across the screen based on scroll position
+- **Letter-by-Letter Reveal**: Headline "WELCOME ITZFIZZ" reveals as the car passes each letter
+- **Statistics Boxes**: Multiple stat cards fade in at different scroll positions
+- **Smooth Performance**: Uses GSAP ScrollTrigger with transform properties for optimal performance
+- **Responsive Design**: Works across different screen sizes
+
+## Tech Stack
+
+- **Framework**: Next.js 15 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Animation**: GSAP + ScrollTrigger
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+ 
+- npm or yarn
+
+### Installation
 
 ```bash
+# Clone the repository
+git clone <your-repo-url>
+
+# Navigate to the project
+cd hero-scroll-animation
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+The static files will be in the `dist` folder.
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment to GitHub Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Create a new repository on GitHub
+2. Push this code to the repository:
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git branch -M main
+   git remote add origin https://github.com/<username>/<repo-name>.git
+   git push -u origin main
+   ```
+3. Go to Settings > Pages in your GitHub repository
+4. Select "Deploy from a branch" and choose the `main` branch with `/dist` folder
+5. Your site will be live at `https://<username>.github.io/<repo-name>`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+```
+app/
+├── components/
+│   └── Hero.tsx          # Main hero section with scroll animation
+├── page.tsx              # Main page
+├── layout.tsx            # Root layout
+└── globals.css           # Global styles
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Animation Details
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Car Movement**: Smooth horizontal translation tied to scroll progress
+- **Trail Effect**: Green trail extends behind the car as it moves
+- **Letter Reveal**: Each letter lights up when the car passes over it
+- **Stat Boxes**: Fade in at specific scroll positions (400px, 600px, 800px, 1000px)
+
+## Links
+
+- **Live Demo**: https://paraschaturvedi.github.io/car-scroll-animation (Reference)
+
+## License
+
+MIT
